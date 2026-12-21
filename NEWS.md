@@ -1,3 +1,7 @@
+# emdi 2.2.4
+* Change of maintainer: Nora Würz (nora.wuerz@uni-bamberg.de) takes over from
+  Soeren Pannier. 
+  
 # emdi 2.2.3
 * Adapted linking to foreign packages
 * Added citation for area level models
